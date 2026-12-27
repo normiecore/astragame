@@ -1,0 +1,16 @@
+; AstraGame Print Atlas Lab, Godot 4.8
+config_version=5
+[application]
+config/name="AstraGame — Print Atlas Lab"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=720
+window/size/viewport_height=1440
+window/size/window_width_override=450
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.98,0.93,0.82,1)
