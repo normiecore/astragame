@@ -23,3 +23,9 @@ The three assets are real GLB meshes and materials, imported into a Godot Compat
 The generator batches static geometry by material to limit draw overhead. A production implementation would profile actual GPU time, frame pacing, memory, battery/thermal behaviour and different device generations, then tune shadow and screen resolution, culling, texture compression and LOD. There is no iOS export, signing, continuous CI or TestFlight deployment configured in this experiment.
 
 No external assets. All geometry is procedurally generated and editable through the included script.
+
+## Offline preview gallery
+
+![Porcelain Tide](previews/01_porcelain.jpg)
+![Woodblock Coast](previews/02_woodblock.jpg)
+![Lantern Nocturne](previews/03_nocturne.jpg)

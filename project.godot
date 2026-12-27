@@ -1,0 +1,13 @@
+; AstraGame - standalone mobile art lab
+config_version=5
+[application]
+config/name="AstraGame Visual Lab"
+run/main_scene="res://main.tscn"
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.13,0.18,0.21,1)
