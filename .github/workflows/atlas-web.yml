@@ -2,7 +2,7 @@ name: Export Print Atlas Web
 on:
   push:
     branches: [prototype/print-atlas-web]
-    paths: ["atlas/export_presets.cfg", ".github/workflows/atlas-web.yml"]
+    paths: ["atlas/export_presets.cfg", "atlas/project.godot", ".github/workflows/atlas-web.yml"]
   workflow_dispatch:
 permissions:
   contents: read
